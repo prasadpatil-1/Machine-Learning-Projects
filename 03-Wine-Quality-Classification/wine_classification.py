@@ -10,7 +10,7 @@ from sklearn.preprocessing import StandardScaler
 #####################################################################
 # Function Name : MarvellousClassifier
 # Description   : Train and test a KNN model using the Wine dataset
-# Author        : Pranav Avinash Narkhede
+# Author        : Prasad Gopalkrushna Patil
 #####################################################################
 
 def MarvellousClassifier(DataPath):
@@ -204,7 +204,7 @@ def MarvellousClassifier(DataPath):
 #####################################################################
 # Function Name : main
 # Description   : Starting point of the program
-# Author        : Pranav Avinash Narkhede
+# Author        : Prasad Gopalkrushna Patil
 #####################################################################
 
 def main():
