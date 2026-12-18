@@ -103,7 +103,7 @@ Actual evaluation results are generated when the Python script runs.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/pranavavinashnarkhede/Machine-Learning-Projects.git
+git clone https://github.com/prasadpatil-1/Machine-Learning-Projects.git
 ```
 
 
