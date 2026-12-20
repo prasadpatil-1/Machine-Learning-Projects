@@ -9,7 +9,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 ######################################################################
 # Function Name : CaliforniaHousingLinearRegression
 # Description   : Predict house prices using Simple Linear Regression
-# Author        : Pranav Avinash Narkhede
+# Author        : Prasad Gopalkrushna Patil
 ######################################################################
 
 def CaliforniaHousingLinearRegression(DataPath):
